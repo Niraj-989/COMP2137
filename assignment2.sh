@@ -99,15 +99,15 @@ do
 
     if [ ! -f /home/$USER/.ssh/id_rsa ]
     then
-        sudo -u $USER ssh-keygen -t rsa -N "" \
-        -f /home/$USER/.ssh/id_rsa
+        su - $USER -c "ssh-keygen -t rsa -N '' -f /home/$USER/.ssh/id_rsa"
+
+
     fi
 
 
     if [ ! -f /home/$USER/.ssh/id_ed25519 ]
     then
-        sudo -u $USER ssh-keygen -t ed25519 -N "" \
-        -f /home/$USER/.ssh/id_ed25519
+        su - $USER -c "ssh-keygen -t ed25519 -N '' -f /home/$USER/.ssh/id_ed25519"
     fi
 
 
